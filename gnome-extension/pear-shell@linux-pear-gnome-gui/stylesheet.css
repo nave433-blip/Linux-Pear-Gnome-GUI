@@ -1,0 +1,100 @@
+/* Pear Shell GNOME backend — translucent glass.
+   GNOME exposes no blur-behind API to extensions, so this is honest
+   translucency (rgba), not fake blur. Palette matches the layer-shell
+   backend: Night Plum / Deep Glass / Pear Violet / Citrus Ember. */
+
+.pear-glyph {
+    font-size: 16px;
+    padding: 0 6px;
+}
+
+.pear-panel-label {
+    font-weight: bold;
+    color: #f3f4f6;
+    padding: 0 6px;
+}
+
+.pear-menu-header {
+    font-weight: bold;
+    color: #a3e635;
+}
+
+.pear-search {
+    min-width: 260px;
+    border-radius: 12px;
+    padding: 6px 10px;
+    background-color: rgba(255, 255, 255, 0.10);
+    color: #f3f4f6;
+}
+
+.pear-pulse {
+    font-family: monospace;
+    font-size: 11px;
+    color: #e9e4ff;
+}
+
+.pear-workspaces {
+    spacing: 4px;
+    padding: 0 4px;
+}
+
+.pear-ws {
+    border-radius: 999px;
+    padding: 2px 9px;
+    font-weight: bold;
+    color: #cfc9ee;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.pear-ws-active {
+    background-color: #a77bea;
+    color: #ffffff;
+    box-shadow: inset 0 -3px 0 #ff9a45;
+}
+
+.pear-dock {
+    spacing: 6px;
+    padding: 8px 12px;
+    border-radius: 26px;
+    background-color: rgba(22, 15, 36, 0.78);
+    border: 1px solid rgba(167, 123, 234, 0.55);
+    box-shadow: 0 14px 44px rgba(0, 0, 0, 0.6);
+}
+
+.pear-dock-cell {
+    spacing: 0;
+}
+
+.pear-dock-btn {
+    padding: 6px;
+    border-radius: 16px;
+}
+
+.pear-dock-btn:hover {
+    background-color: rgba(255, 154, 69, 0.28);
+}
+
+.pear-rundot {
+    color: #ff9a45;
+    font-size: 8px;
+    text-align: center;
+}
+
+.pear-tooltip {
+    padding: 4px 10px;
+    border-radius: 10px;
+    background-color: rgba(22, 15, 36, 0.92);
+    border: 1px solid rgba(167, 123, 234, 0.55);
+    color: #f3f4f6;
+    font-size: 12px;
+}
+
+.pear-win {
+    spacing: 6px;
+    padding: 6px;
+}
+
+.pear-win-title {
+    color: #f3f4f6;
+    font-size: 12px;
+}

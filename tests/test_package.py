@@ -16,7 +16,8 @@ class PackageTest(unittest.TestCase):
                     "assets/pear-mark.svg", "theme/pear-glass.css",
                     "theme/pear-exact-layout.css", "install.sh",
                     "uninstall.sh", "curl-install.sh", "README.md",
-                    "docs/INSTALL.md",
+                    "docs/INSTALL.md", "docs/DUAL_BACKEND.md",
+                    "pear_backends.py",
                     "Formula/linux-pear-gnome-gui.rb"):
             self.assertTrue(os.path.isfile(os.path.join(ROOT, rel)), rel)
 

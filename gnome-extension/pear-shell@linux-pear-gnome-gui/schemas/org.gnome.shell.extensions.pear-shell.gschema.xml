@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.pear-shell"
+          path="/org/gnome/shell/extensions/pear-shell/">
+    <key name="dock-icon-size" type="i">
+      <default>44</default>
+      <range min="28" max="72"/>
+      <summary>Dock icon size (px)</summary>
+    </key>
+    <key name="dock-magnification" type="b">
+      <default>true</default>
+      <summary>Magnify dock icons on hover</summary>
+    </key>
+    <key name="dock-monitor" type="i">
+      <default>-1</default>
+      <range min="-1" max="15"/>
+      <summary>Dock monitor index (-1 = primary)</summary>
+    </key>
+    <key name="show-pulse" type="b">
+      <default>true</default>
+      <summary>Show PULSE telemetry in the pear menu</summary>
+    </key>
+    <key name="telemetry-interval" type="i">
+      <default>5</default>
+      <range min="2" max="60"/>
+      <summary>PULSE polling interval (seconds); reduced automatically while a fullscreen window/game is active</summary>
+    </key>
+  </schema>
+</schemalist>

@@ -7,10 +7,12 @@ a magnifying glass dock. Dark violet glass with purple/orange accents.
 Original implementation and artwork (the pear mark is original, not an
 Apple logo).
 
-Built with GTK3 + [gtk-layer-shell](https://github.com/wmww/gtk-layer-shell).
-Developed on Pop!_OS / COSMIC; it runs on any Wayland compositor that
-supports the layer-shell protocol. It does **not** replace your
-compositor or window manager — it draws shell surfaces over it.
+Dual backend (see `docs/DUAL_BACKEND.md`): GTK3 + gtk-layer-shell on
+COSMIC/Sway/Hyprland and other layer-shell compositors, and a native
+GNOME Shell extension (GNOME 45–49) on GNOME, which does not expose
+layer-shell to third-party clients. `./install.sh` auto-detects;
+`--backend cosmic|gnome` forces one. It does **not** replace your
+compositor or window manager.
 
 ## Requirements
 
@@ -66,7 +68,9 @@ unauthenticated Homebrew tap installs work as-is.
 
 ## Layout
 
-- `pear_shell.py` — the shell (top bar, dock, panels)
+- `pear_shell.py` — layer-shell backend (top bar, dock, panels)
+- `gnome-extension/` — native GNOME Shell extension backend
+- `pear_backends.py` — desktop detection / backend selection
 - `pear_telemetry.py` — read-only system telemetry (stdlib only)
 - `shell/exact_hud.py` — HUD backends (CPU/RAM/net/toggles/notifications)
 - `assets/pear-mark.svg` — original pear artwork

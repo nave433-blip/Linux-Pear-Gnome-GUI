@@ -5,8 +5,8 @@
 ```bash
 git clone https://github.com/nave433-blip/Linux-Pear-Gnome-GUI.git
 cd Linux-Pear-Gnome-GUI
-./install.sh                 # or ./install.sh --no-autostart
-pear-shell
+./install.sh                 # auto-detect backend (or --backend cosmic|gnome)
+pear-shell                   # layer-shell backend; GNOME uses the extension
 ```
 
 Installs to `~/.local/pear-shell`, launcher at `~/.local/bin/pear-shell`,
@@ -55,10 +55,10 @@ Constraints:
 
 ## Notes
 
-- Requires a Wayland session whose compositor supports layer-shell
-  (COSMIC, Sway, Hyprland, etc.). Plain GNOME Shell does not expose
-  layer-shell to third-party clients, so Pear Shell cannot draw its
-  surfaces there without a compositor that supports the protocol.
+- Layer-shell backend requires a Wayland compositor with layer-shell
+  (COSMIC, Sway, Hyprland, etc.). On GNOME Shell (45–49) the installer
+  installs the native extension backend instead — see
+  `docs/DUAL_BACKEND.md`.
 - Optional integrations light up when present: NetworkManager,
   BlueZ, PipeWire/PulseAudio (`pactl`), MPRIS (`playerctl`), mako
   notifications, NVIDIA GPU stats, local Ollama.
