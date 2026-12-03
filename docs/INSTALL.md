@@ -24,11 +24,7 @@ sudo apt install python3-gi gir1.2-gtk-3.0 gir1.2-gtklayershell-0.1
 curl -fsSL https://raw.githubusercontent.com/nave433-blip/Linux-Pear-Gnome-GUI/main/curl-install.sh | bash
 ```
 
-**Private-repo constraint:** raw GitHub URLs and unauthenticated
-tarball downloads do not work for private repositories. While this
-repo is private, either clone it with your own auth (option 1) or run
-`GITHUB_TOKEN=<token> ./curl-install.sh`. The one-liner starts working
-as-is if/when the repo is made public.
+This repo is public, so the one-liner works unauthenticated.
 
 ## 3. Homebrew (Linuxbrew)
 
@@ -44,9 +40,8 @@ brew install --HEAD linux-pear-gnome-gui
 Constraints:
 
 - **Head-only**: no tagged release tarball exists yet, hence `--HEAD`.
-- **Private repo**: the tap clone and the formula's git URL need your
-  GitHub authentication; unauthenticated `brew install` requires the
-  repo to be public.
+- The repo is public, so the tap clone and formula git URL work
+  unauthenticated.
 - **System bindings**: GTK3/gtk-layer-shell GI typelibs come from your
   distro (`apt` line above), not from Homebrew.
 - Homebrew does not set up autostart; add the desktop entry from

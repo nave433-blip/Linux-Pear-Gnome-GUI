@@ -36,7 +36,7 @@ From a checkout of this repo:
 pear-shell              # launch (needs a Wayland session)
 ```
 
-Or via the curl installer (see the private-repo note below):
+Or via the curl installer:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/nave433-blip/Linux-Pear-Gnome-GUI/main/curl-install.sh | bash
@@ -54,12 +54,10 @@ see `docs/INSTALL.md` for tap instructions and constraints.
 Removes `~/.local/pear-shell`, the `pear-shell` launcher, and the
 autostart entry. Nothing else on your system is touched.
 
-## Private-repo note
+## Public repo
 
-This repository is private. The `curl … | bash` one-liner and
-unauthenticated Homebrew installs only work once the repo is public
-(or you supply a GitHub token: `GITHUB_TOKEN=… ./curl-install.sh`).
-Until then, clone with your own GitHub auth and run `./install.sh`.
+This repository is public, so the `curl … | bash` one-liner and
+unauthenticated Homebrew tap installs work as-is.
 
 ## Configuration
 
@@ -77,5 +75,5 @@ Until then, clone with your own GitHub auth and run `./install.sh`.
 
 ## License
 
-Private project; all rights reserved. No license is granted by
-publishing this repository to its owner account.
+All rights reserved. Public visibility is for access/install;
+no license to copy, modify, or redistribute is granted.

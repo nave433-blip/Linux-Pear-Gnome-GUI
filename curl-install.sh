@@ -3,10 +3,8 @@
 #
 #   curl -fsSL https://raw.githubusercontent.com/nave433-blip/Linux-Pear-Gnome-GUI/main/curl-install.sh | bash
 #
-# NOTE: that one-liner needs a PUBLIC repo. While the repo is private,
-# download this script with your own auth and run it with a token:
-#   GITHUB_TOKEN=<token> ./curl-install.sh
-# The token is used only for the tarball download and never stored.
+# The repo is public, so no auth is needed. GITHUB_TOKEN is still
+# honored if set (e.g. for rate limits) and never stored.
 set -euo pipefail
 
 REPO="${PEAR_SHELL_REPO:-nave433-blip/Linux-Pear-Gnome-GUI}"
@@ -21,7 +19,7 @@ if [ -n "${GITHUB_TOKEN:-}" ]; then
        -H "Accept: application/vnd.github+json" "$URL" -o "$TMP/pear.tar.gz"
 else
   curl -fsSL "$URL" -o "$TMP/pear.tar.gz" || {
-    echo "Download failed. If the repo is private, re-run with GITHUB_TOKEN set," >&2
+    echo "Download failed. Check your connection, or clone the repo" >&2
     echo "or clone it yourself and run ./install.sh." >&2
     exit 1
   }
