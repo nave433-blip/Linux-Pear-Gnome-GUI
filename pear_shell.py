@@ -11,6 +11,30 @@ Apple logo. GTK3 + gtk-layer-shell, user-level install.
 """
 import os, subprocess, datetime, glob, configparser, re, shutil, sys, threading
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+# Backend selection runs before any GTK import so GNOME users get the
+# native-extension path instead of a layer-shell import crash. The
+# layer-shell backend below is unchanged for COSMIC/Sway/Hyprland.
+try:
+    import pear_backends
+    _backend = pear_backends.detect()
+except Exception:
+    _backend = {"backend": "layer-shell", "reason": "detection unavailable"}
+if "--detect-backend" in sys.argv:
+    import json as _json
+    print(_json.dumps(_backend, indent=2))
+    sys.exit(0 if _backend["backend"] != "unsupported" else 1)
+if _backend["backend"] == "gnome-extension":
+    print("Pear Shell: GNOME desktop detected — use the native GNOME "
+          "Shell extension backend (gnome-extension/), installed by "
+          "./install.sh --backend gnome and enabled with:\n"
+          "  gnome-extensions enable pear-shell@linux-pear-gnome-gui\n"
+          "GNOME does not expose layer-shell to third-party clients, "
+          "so this GTK3 shell cannot draw there. Set "
+          "PEAR_SHELL_BACKEND=layer-shell to force it anyway.")
+    sys.exit(0)
+if _backend["backend"] == "unsupported":
+    print(f"Pear Shell: unsupported session — {_backend['reason']}")
+    sys.exit(1)
 try:
     import pear_telemetry
 except Exception:
