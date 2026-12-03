@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Pear Shell
+Comment=Liquid-glass Wayland desktop shell
+Exec=pear-shell
+Icon=pear-mark
+Categories=System;
+X-GNOME-Autostart-enabled=true

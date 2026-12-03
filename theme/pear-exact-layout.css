@@ -1,0 +1,56 @@
+/* Pear Shell exact-layout theme .
+   Layout: blue-violet liquid glass, POS drawer left,
+   Open Windows center, Applications bottom-left, control center +
+   notifications right, System Monitor bottom-right, glass dock.
+   Original implementation; pear mark original, no Apple assets. */
+* { font-family: 'Inter','Ubuntu',sans-serif; }
+window { background: transparent; }
+.topbar { background: rgba(28,38,84,0.55); border-bottom: 1px solid rgba(160,190,255,0.35);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.22); padding: 2px 12px; }
+.glass, .panel, .pos-drawer, .open-windows, .apps-grid, .control-center, .sysmon {
+  background: rgba(38,52,110,0.52); border: 1px solid rgba(170,200,255,0.42);
+  border-radius: 22px; padding: 16px;
+  box-shadow: 0 14px 44px rgba(0,0,0,0.45), inset 0 1px 0 rgba(255,255,255,0.28); }
+.sysmon { border-radius: 16px; padding: 10px 14px; }
+.dockglass { background: rgba(70,90,160,0.42); border: 1px solid rgba(190,215,255,0.50);
+  border-radius: 28px; padding: 6px 12px;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.35); }
+button { background: transparent; border: none; color: #f3f6ff; padding: 4px 8px; border-radius: 10px; }
+button:hover { background: rgba(255,255,255,0.18); }
+button:focus { outline: 2px solid #A77BEA; outline-offset: 1px; }
+.dockbtn { padding: 6px; border-radius: 16px; }
+.dockbtn:hover { background: rgba(255,154,69,0.30); }
+.task { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.20);
+  border-radius: 8px; padding: 3px 10px; font-size: 12px; }
+.ws { border-radius: 999px; padding: 2px 9px; font-weight: bold; color: #dbe6ff; }
+.wsactive { background: #2f7bff; box-shadow: inset 0 -3px 0 #FF9A45; color: #ffffff;
+  border-radius: 999px; padding: 2px 9px; font-weight: bold; }
+.clock { font-weight: bold; color: #ffffff; }
+.pear { font-size: 20px; color: #a3e635; padding: 2px 8px; }
+menu { background: rgba(24,32,72,0.94); border: 1px solid rgba(170,200,255,0.5); border-radius: 14px; padding: 6px; }
+menuitem { color: #f3f6ff; padding: 6px 14px; border-radius: 8px; }
+menuitem:hover { background: rgba(47,123,255,0.45); }
+.card, .notif-card { background: rgba(255,255,255,0.13); border: 1px solid rgba(255,255,255,0.14);
+  border-radius: 16px; padding: 10px 14px; margin: 4px 0; }
+.toggle { background: rgba(255,255,255,0.16); border-radius: 999px; padding: 12px; }
+.toggleon { background: #2f7bff; box-shadow: 0 4px 14px rgba(47,123,255,0.55);
+  border-radius: 999px; padding: 12px; color: #ffffff; }
+.menurow { padding: 7px 10px; border-radius: 10px; }
+.menurow:hover { background: rgba(255,255,255,0.16); }
+label { color: #f3f6ff; }
+.dim { color: #c3d2f5; font-size: 12px; }
+.bigclock { font-size: 34px; font-weight: bold; color: #ffffff; }
+.title { font-size: 18px; font-weight: bold; color: #ffffff; }
+scale trough { background: rgba(255,255,255,0.22); border-radius: 999px; min-height: 6px; }
+scale highlight { background: #ffffff; border-radius: 999px; }
+scale slider { background: #ffffff; border-radius: 999px; min-width: 18px; min-height: 18px; }
+entry { background: rgba(255,255,255,0.14); color: #ffffff; border-radius: 12px; padding: 6px 10px; }
+.rundot { color: #ffffff; font-size: 10px; }
+.sep { background: rgba(255,255,255,0.28); min-width: 1px; margin: 8px 4px; }
+levelbar trough { background: rgba(255,255,255,0.16); border-radius: 999px; min-height: 8px; }
+levelbar block.filled { background: #4da3ff; border-radius: 999px; }
+.hud { background: rgba(24,32,72,0.55); border: 1px solid rgba(170,200,255,0.4); border-radius: 16px; padding: 10px 14px; }
+.hudline { color: #e9efff; font-size: 12px; font-family: monospace; }
+.telemetry { color: #a3e635; font-size: 11px; font-family: monospace; }
+.preview { background: rgba(16,22,52,0.72); border: 1px solid rgba(170,200,255,0.45); border-radius: 14px; padding: 18px; }
+.sysmon-line { color: #e9efff; font-size: 12px; font-family: monospace; }
